@@ -951,5 +951,6 @@
   "Previous page": "หน้าก่อนหน้า",
   "Next page": "หน้าถัดไป",
   "Clear {filter}": "ล้าง{filter}",
-  "{label}: {value}": "{label}: {value}"
+  "{label}: {value}": "{label}: {value}",
+  "Your microphone has recorded only silence for a while. Check that the right mic is chosen and switched on.": "ไมโครโฟนของคุณบันทึกแต่ความเงียบมาสักครู่ ตรวจสอบว่าเลือกไมค์ที่ถูกต้องและเปิดอยู่"
 }

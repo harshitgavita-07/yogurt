@@ -1063,5 +1063,6 @@
   "Previous page": "الصفحة السابقة",
   "Next page": "الصفحة التالية",
   "Clear {filter}": "مسح {filter}",
-  "{label}: {value}": "{label}: {value}"
+  "{label}: {value}": "{label}: {value}",
+  "Your microphone has recorded only silence for a while. Check that the right mic is chosen and switched on.": "لم يسجل الميكروفون سوى الصمت لفترة. تحقق من اختيار الميكروفون الصحيح وأنه قيد التشغيل."
 }

@@ -1014,5 +1014,6 @@
   "Previous page": "Edellinen sivu",
   "Next page": "Seuraava sivu",
   "Clear {filter}": "Tyhjennä {filter}",
-  "{label}: {value}": "{label}: {value}"
+  "{label}: {value}": "{label}: {value}",
+  "Your microphone has recorded only silence for a while. Check that the right mic is chosen and switched on.": "Mikrofoni on tallentanut pelkkää hiljaisuutta jo jonkin aikaa. Tarkista, että oikea mikrofoni on valittuna ja päällä."
 }

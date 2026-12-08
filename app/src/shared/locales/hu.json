@@ -984,5 +984,6 @@
   "Previous page": "Előző oldal",
   "Next page": "Következő oldal",
   "Clear {filter}": "{filter} törlése",
-  "{label}: {value}": "{label}: {value}"
+  "{label}: {value}": "{label}: {value}",
+  "Your microphone has recorded only silence for a while. Check that the right mic is chosen and switched on.": "A mikrofon egy ideje csak csendet rögzít. Ellenőrizd, hogy a megfeleő mikrofon van-e kiválasztva és be van-e kapcsolva."
 }

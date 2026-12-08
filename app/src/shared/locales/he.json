@@ -1020,5 +1020,6 @@
   "Previous page": "העמוד הקודם",
   "Next page": "העמוד הבא",
   "Clear {filter}": "ניקוי {filter}",
-  "{label}: {value}": "{label}: {value}"
+  "{label}: {value}": "{label}: {value}",
+  "Your microphone has recorded only silence for a while. Check that the right mic is chosen and switched on.": "המיקרופון הקליט רק דממה זמן מה. בדקו שהמיקרופון הנכון נבחר ושהוא מופעל."
 }

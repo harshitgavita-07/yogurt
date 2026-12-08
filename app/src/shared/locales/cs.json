@@ -1049,5 +1049,6 @@
   "Previous page": "Předchozí stránka",
   "Next page": "Další stránka",
   "Clear {filter}": "Vymazat {filter}",
-  "{label}: {value}": "{label}: {value}"
+  "{label}: {value}": "{label}: {value}",
+  "Your microphone has recorded only silence for a while. Check that the right mic is chosen and switched on.": "Mikrofon už chvíli nahrává jen ticho. Zkontrolujte, že je vybrán správný mikrofon a že je zapnutý."
 }

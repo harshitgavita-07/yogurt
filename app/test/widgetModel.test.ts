@@ -129,6 +129,8 @@ describe('transcription hints', () => {
     expect(hintAt(w)).toBe("The speech model isn't ready yet, so only audio is being saved.")
     w.warn('falling-behind')
     expect(hintAt(w)).toBe('Yogurt is falling behind. Some lines may be missing.')
+    w.warn('silent-mic')
+    expect(hintAt(w)).toBe('Your microphone has recorded only silence for a while. Check that the right mic is chosen and switched on.')
     expect(w.view(2000)!.note?.tone).toBe('hint')
     w.warn('no-mic')
     expect(w.view(2000)!.note?.code).toBe('no-mic')
@@ -178,7 +180,7 @@ describe('stopped because the call ended', () => {
 
 describe('a notice about the transcript', () => {
   // #217: "Live transcription paused" held the recorder open over other windows for the rest of a 2 h meeting
-  it.each(['live-paused', 'transcribe-failed', 'no-speech-model', 'falling-behind'] as const)('%s opens the recorder to say so, then lets it close; hovering still shows it', (code) => {
+  it.each(['live-paused', 'transcribe-failed', 'no-speech-model', 'falling-behind', 'silent-mic'] as const)('%s opens the recorder to say so, then lets it close; hovering still shows it', (code) => {
     const w = new WidgetModel('win32')
     w.start(m)
     w.warn(code, 5000)

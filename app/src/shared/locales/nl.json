@@ -1008,5 +1008,6 @@
   "Previous page": "Vorige pagina",
   "Next page": "Volgende pagina",
   "Clear {filter}": "{filter} wissen",
-  "{label}: {value}": "{label}: {value}"
+  "{label}: {value}": "{label}: {value}",
+  "Your microphone has recorded only silence for a while. Check that the right mic is chosen and switched on.": "Je microfoon heeft een tijdje alleen stilte opgenomen. Controleer of de juiste microfoon is gekozen en aan staat."
 }

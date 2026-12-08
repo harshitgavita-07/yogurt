@@ -1008,5 +1008,6 @@
   "Previous page": "Forrige side",
   "Next page": "Næste side",
   "Clear {filter}": "Ryd {filter}",
-  "{label}: {value}": "{label}: {value}"
+  "{label}: {value}": "{label}: {value}",
+  "Your microphone has recorded only silence for a while. Check that the right mic is chosen and switched on.": "Din mikrofon har kun optaget stilhed i et stykke tid. Tjek, at den rigtige mikrofon er valgt og tændt."
 }

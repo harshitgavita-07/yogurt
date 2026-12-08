@@ -1008,5 +1008,6 @@
   "Previous page": "Föregående sida",
   "Next page": "Nästa sida",
   "Clear {filter}": "Rensa {filter}",
-  "{label}: {value}": "{label}: {value}"
+  "{label}: {value}": "{label}: {value}",
+  "Your microphone has recorded only silence for a while. Check that the right mic is chosen and switched on.": "Din mikrofon har bara spelat in tystnad ett tag. Kontrollera att rätt mikrofon är vald och påslagen."
 }

@@ -984,5 +984,6 @@
   "Previous page": "Önceki sayfa",
   "Next page": "Sonraki sayfa",
   "Clear {filter}": "{filter} temizle",
-  "{label}: {value}": "{label}: {value}"
+  "{label}: {value}": "{label}: {value}",
+  "Your microphone has recorded only silence for a while. Check that the right mic is chosen and switched on.": "Mikrofonunuz bir süredir yalnızca sessizlik kaydetti. Doğru mikrofonun seçili ve açık olduğunu kontrol edin."
 }

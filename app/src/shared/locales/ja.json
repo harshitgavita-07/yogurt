@@ -951,5 +951,6 @@
   "Previous page": "前のページ",
   "Next page": "次のページ",
   "Clear {filter}": "{filter}をクリア",
-  "{label}: {value}": "{label}：{value}"
+  "{label}: {value}": "{label}：{value}",
+  "Your microphone has recorded only silence for a while. Check that the right mic is chosen and switched on.": "マイクがしばらく無音だけを録音しています。正しいマイクが選択され、オンになっているか確認してください。"
 }

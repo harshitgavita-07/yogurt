@@ -951,5 +951,6 @@
   "Previous page": "이전 페이지",
   "Next page": "다음 페이지",
   "Clear {filter}": "{filter} 지우기",
-  "{label}: {value}": "{label}: {value}"
+  "{label}: {value}": "{label}: {value}",
+  "Your microphone has recorded only silence for a while. Check that the right mic is chosen and switched on.": "마이크가 한동안 무음만 녹음했습니다. 올바른 마이크가 선택되어 켜져 있는지 확인하세요."
 }

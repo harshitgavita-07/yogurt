@@ -951,5 +951,6 @@
   "Previous page": "上一頁",
   "Next page": "下一頁",
   "Clear {filter}": "清除{filter}",
-  "{label}: {value}": "{label}：{value}"
+  "{label}: {value}": "{label}：{value}",
+  "Your microphone has recorded only silence for a while. Check that the right mic is chosen and switched on.": "麥克風有一段時間只錄到靜音。請檢查是否選擇了正確的麥克風並已開啟。"
 }

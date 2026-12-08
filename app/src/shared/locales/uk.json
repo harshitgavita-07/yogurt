@@ -1046,5 +1046,6 @@
   "Previous page": "Попередня сторінка",
   "Next page": "Наступна сторінка",
   "Clear {filter}": "Очистити {filter}",
-  "{label}: {value}": "{label}: {value}"
+  "{label}: {value}": "{label}: {value}",
+  "Your microphone has recorded only silence for a while. Check that the right mic is chosen and switched on.": "Мікрофон уже певний час записує лише тишу. Перевірте, чи вибрано правильний мікрофон і чи він увімкнений."
 }

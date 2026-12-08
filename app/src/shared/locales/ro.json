@@ -1027,5 +1027,6 @@
   "Previous page": "Pagina anterioară",
   "Next page": "Pagina următoare",
   "Clear {filter}": "Șterge {filter}",
-  "{label}: {value}": "{label}: {value}"
+  "{label}: {value}": "{label}: {value}",
+  "Your microphone has recorded only silence for a while. Check that the right mic is chosen and switched on.": "Microfonul a înregistrat doar liniște o vreme. Verifică dacă este ales microfonul potrivit și dacă este pornit."
 }

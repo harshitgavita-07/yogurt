@@ -1008,5 +1008,6 @@
   "Previous page": "Vorherige Seite",
   "Next page": "Nächste Seite",
   "Clear {filter}": "{filter} löschen",
-  "{label}: {value}": "{label}: {value}"
+  "{label}: {value}": "{label}: {value}",
+  "Your microphone has recorded only silence for a while. Check that the right mic is chosen and switched on.": "Dein Mikrofon hat eine Weile nur Stille aufgenommen. Prüfe, ob das richtige Mikrofon ausgewählt und eingeschaltet ist."
 }

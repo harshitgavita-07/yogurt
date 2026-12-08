@@ -984,5 +984,6 @@
   "Previous page": "আগের পৃষ্ঠা",
   "Next page": "পরের পৃষ্ঠা",
   "Clear {filter}": "{filter} মুছুন",
-  "{label}: {value}": "{label}: {value}"
+  "{label}: {value}": "{label}: {value}",
+  "Your microphone has recorded only silence for a while. Check that the right mic is chosen and switched on.": "আপনার মাইক্রোফোন কিছুক্ষণ ধরে শুধু নীরবতা রেকর্ড করেছে। সঠিক মাইকটি বেছে নেওয়া হয়েছে এবং চালু আছে কিনা দেখুন।"
 }

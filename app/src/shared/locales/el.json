@@ -1011,5 +1011,6 @@
   "Previous page": "Προηγούμενη σελίδα",
   "Next page": "Επόμενη σελίδα",
   "Clear {filter}": "Εκκαθάριση {filter}",
-  "{label}: {value}": "{label}: {value}"
+  "{label}: {value}": "{label}: {value}",
+  "Your microphone has recorded only silence for a while. Check that the right mic is chosen and switched on.": "Το μικρόφωνό σας έχει καταγράψει μόνο σιωπή εδώ και λίγη ώρα. Ελέγξτε ότι έχει επιλεγεί το σωστό μικρόφωνο και ότι είναι ενεργοποιημένο."
 }

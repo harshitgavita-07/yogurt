@@ -993,5 +993,6 @@
   "Previous page": "पिछला पृष्ठ",
   "Next page": "अगला पृष्ठ",
   "Clear {filter}": "{filter} साफ़ करें",
-  "{label}: {value}": "{label}: {value}"
+  "{label}: {value}": "{label}: {value}",
+  "Your microphone has recorded only silence for a while. Check that the right mic is chosen and switched on.": "आपके माइक्रोफ़ोन ने कुछ देर से सिर्फ़ ख़ामोशी रिकॉर्ड की है। जाँचें कि सही माइक चुना गया है और वह चालू है।"
 }

@@ -951,5 +951,6 @@
   "Previous page": "Halaman sebelumnya",
   "Next page": "Halaman seterusnya",
   "Clear {filter}": "Kosongkan {filter}",
-  "{label}: {value}": "{label}: {value}"
+  "{label}: {value}": "{label}: {value}",
+  "Your microphone has recorded only silence for a while. Check that the right mic is chosen and switched on.": "Mikrofon anda hanya merakamkan kesenyapan untuk seketika. Semak bahawa mik yang betul dipilih dan dihidupkan."
 }

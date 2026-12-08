@@ -951,5 +951,6 @@
   "Previous page": "Trang trước",
   "Next page": "Trang sau",
   "Clear {filter}": "Xóa {filter}",
-  "{label}: {value}": "{label}: {value}"
+  "{label}: {value}": "{label}: {value}",
+  "Your microphone has recorded only silence for a while. Check that the right mic is chosen and switched on.": "Micrô của bạn chỉ ghi lại khoảng lặng trong một lúc. Hãy kiểm tra xem đã chọn đúng mic và mic đã bật chưa."
 }

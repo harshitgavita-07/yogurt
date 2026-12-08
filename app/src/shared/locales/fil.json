@@ -999,5 +999,6 @@
   "Previous page": "Nakaraang pahina",
   "Next page": "Susunod na pahina",
   "Clear {filter}": "I-clear ang {filter}",
-  "{label}: {value}": "{label}: {value}"
+  "{label}: {value}": "{label}: {value}",
+  "Your microphone has recorded only silence for a while. Check that the right mic is chosen and switched on.": "Puro katahimikan lang ang naitala ng mikropono mo nang matagal. Tingnan kung tamang mic ang napili at nakabukas ito."
 }

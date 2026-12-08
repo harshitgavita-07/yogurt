@@ -8,6 +8,7 @@ import { fakeAudioDuration, fakeCaptureProc, joinFakeParts } from './fakeCapture
 import type { RecordingStart } from './meeting'
 import { createCrashPolicy } from './crashPolicy'
 import { createLevelLog } from './levelLog'
+import { createSilentMicWatch } from './silentMic'
 import { micIsOff, type MicState } from '../shared/types'
 import { helperFile } from '../shared/platform'
 
@@ -24,6 +25,8 @@ export type Track = 'me' | 'them'
 export type WarnCode = 'no-system-audio' | 'device-changed' | 'no-mic' | 'mic-gone'
 /** Transcription trouble, shown like the recorder's hints: some audio could not be transcribed / no speech model yet / the queue overflowed */
 export type TranscribeWarn = 'transcribe-failed' | 'no-speech-model' | 'falling-behind' | 'live-paused'
+/** Found by watching levels on this side (silentMic.ts, #169): the mic is there, allowed and unmuted, but records only silence */
+export type SilentWarn = 'silent-mic'
 const WARN_CODES: readonly string[] = ['no-system-audio', 'device-changed', 'no-mic', 'mic-gone'] satisfies WarnCode[]
 /** The mic recording now, after each start or switch: uid null is Auto (the Mac's default input), name the device's */
 export type MicInUse = { uid: string | null; name: string | null }
@@ -253,7 +256,7 @@ export const activeCapture = (): Capture | null => active
 /** What the recording widget hears about: levels, warnings, and the helper's restarts */
 export type RecordingEvent =
   | { t: 'level'; me: number; them: number }
-  | { t: 'warn'; code: WarnCode | TranscribeWarn }
+  | { t: 'warn'; code: WarnCode | TranscribeWarn | SilentWarn }
   | { t: 'hiccup' }
   | { t: 'gave-up' }
   | { t: 'mic-state'; meetingId: string; state: MicState }
@@ -439,6 +442,8 @@ export function hookCapture(p: {
     })
     // how loud each side got, once a minute in main.log (levelLog.ts)
     const levels = createLevelLog()
+    // a live mic that records only silence, said once (silentMic.ts, #169)
+    const silentMic = createSilentMicWatch()
     const attach = (c: Capture, restoreOff = false) => {
       active = c
       c.on('mic-muted', ack => {
@@ -456,8 +461,10 @@ export function hookCapture(p: {
       c.on('warn', (code) => { console.warn('capture warning', code); tell({ t: 'warn', code }) })
       c.on('level', (lv) => {
         tell({ t: 'level', me: s.paused ? 0 : lv.me, them: s.paused ? 0 : lv.them })
-        const line = s.paused ? undefined : levels(lv, Date.now())
+        const now = Date.now()
+        const line = s.paused ? undefined : levels(lv, now)
         if (line) console.info(line)
+        if (silentMic(lv.me, !s.paused && !micIsOff(s.micState), now)) tell({ t: 'warn', code: 'silent-mic' })
       })
       c.on('ended', (e) => {
         // a capture that was stopped on purpose or replaced is not ours to judge
